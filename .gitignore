@@ -1,0 +1,12 @@
+# PlatformIO
+.pio/
+
+# VS Code (local workspace settings & IntelliSense cache)
+.vscode/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
